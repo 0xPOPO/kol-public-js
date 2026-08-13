@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp loader.js main.js index.html dist/"
+  }
+}
